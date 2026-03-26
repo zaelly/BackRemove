@@ -8,4 +8,4 @@ use CodeIgniter\Router\RouteCollection;
 $routes->get('/', 'Home::index');
 $routes->get('/', 'ImageController::index');
 $routes->post('remover-fundo', 'ImageController::remover');
-$routes->get('login', 'AuthController::login');
+$routes->get('login', 'LoginController::Index');

@@ -1,0 +1,31 @@
+/*  */
+:root{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.effectAnimate{
+  background: linear-gradient(to right,  
+    #006eff,
+    #00ff0d,
+    #00ff80,
+    #006eff,
+    #5900ff,
+    #006eff);
+    animation: animate 4s linear infinite;
+    background-size: 200% auto;
+
+   -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+@keyframes animate {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 200% center; 
+    }
+}

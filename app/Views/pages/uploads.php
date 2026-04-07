@@ -1,0 +1,1 @@
+<!-- salvar os uploads no localstorage -->

@@ -1,9 +1,11 @@
+<?php $logo = env('Imglogo') ?: 'img/backremove.png'; ?>
+
 <nav class="flex justify-between fixed top-0 left-0 z-50 px-5 py-3 items-center bg-gray-900 w-full">    
     <!-- desktop -->
     <div class="md:flex hidden justify-between items-center w-full">
         <div class="left flex items-center gap-10">
             <div class="logo flex items-center">
-                <img src="<?= base_url(getenv('Imglogo') ?: 'img/backremove.png') ?>" alt="BackRemove Logo" class="w-10 h-10 mr-2">
+                <img src="<?= base_url($logo) ?>" alt="BackRemove Logo" class="w-10 h-10 mr-2">
                 <a href="/" class="bg-gradient-to-r from-blue-500 to-green-600 bg-clip-text text-transparent font-bold text-3xl">BackRemove</a>
             </div>
             <ul class="flex text-md space-x-4 px-4 text-white font-semibold [text-shadow:_0_4px_8px_rgba(14,_165,_233,_0.5)]">
@@ -14,13 +16,13 @@
             </ul>
         </div>
 
-        <div class="items-center flex">
+        <!-- <div class="items-center flex">
             <a href="/login" class="font-semibold px-4 py-2 bg-blue-900 hover:bg-blue-800 cursor-pointer text-white rounded-full shadow-md hover:shadow-lg transition-all duration-300 ease-in-out">Iniciar sessão</a>
-        </div>
+        </div> -->
     </div>
 
     <div class="logo md:hidden flex">
-        <img src="<?= base_url(getenv('Imglogo') ?: 'img/backremove.png') ?>" alt="BackRemove Logo" class="w-10 h-10 mr-2">
+        <img src="<?= base_url($logo) ?>" alt="BackRemove Logo" class="w-10 h-10 mr-2">
         <a href="/" class="bg-gradient-to-r from-blue-500 to-green-600 bg-clip-text text-transparent font-bold text-3xl">BackRemove</a>
     </div>
     
@@ -42,8 +44,8 @@
             <a href="/contact" class="hover:text-blue-500 transition-all duration-300">Contato</a>
             <a href="/uploads" class="hover:text-blue-500 transition-all duration-300">Uploads</a>
 
-            <hr class="border-green-500">
-            <a href="/login" class="text-white font-bold bg-blue-900 rounded-full py-3 text-center">Iniciar sessão</a>
+            <!-- <hr class="border-green-500">
+            <a href="/login" class="text-white font-bold bg-blue-900 rounded-full py-3 text-center">Iniciar sessão</a> -->
         </div>
     </div>
 </nav>

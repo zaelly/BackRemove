@@ -25,6 +25,8 @@ window.addEventListener('DOMContentLoaded', () => {
         toggleX.onclick = toggleMenu;
     }
 
+    //tras area editavel de transparencia 
+
     const modify = document.getElementById("modify")
     const optionModify = document.getElementById("optionModify")
     const modifyImg = document.getElementById("modifyImg")
@@ -49,4 +51,27 @@ window.addEventListener('DOMContentLoaded', () => {
         }
     })
 
+    // login e cadastro
+    const divRegister = document.querySelector("#register")
+    const divLogin = document.querySelector("#login")
+
+    const toggleRegister = document.querySelector("#toggleRegister")
+    const toggleLogin = document.querySelector("#toggleLogin")
+
+    toggleRegister.addEventListener("click", function(){
+            toggleRegister.classList.remove('bg-white/20')
+            toggleLogin.classList.add('bg-white/20')
+
+            divRegister.classList.remove('hidden')
+            divLogin.classList.add('hidden')
+    })
+
+    toggleLogin.addEventListener("click", function(){
+        toggleRegister.classList.add('bg-white/20')
+        toggleLogin.classList.remove('bg-white/20')
+
+        divRegister.classList.add('hidden')
+        divLogin.classList.remove('hidden')
+    
+    })
 });

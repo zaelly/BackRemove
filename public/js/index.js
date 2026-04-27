@@ -74,4 +74,21 @@ window.addEventListener('DOMContentLoaded', () => {
         divLogin.classList.remove('hidden')
     
     })
+
+
+    async function fetchData() {
+        try{
+            const pegaImagem = await fetch('UploadsController/upload.php')
+            .then(response => response.json())
+            .then(data => {
+                console.log(data)
+                const imageContainer = document.getElementById('result-img');
+                imageContainer.src = data.imageUrl;
+            })
+        }catch(error){
+            console.error('Erro ao buscar dados:', error)
+        }
+    }
+
+    fetchData()
 });

@@ -32,22 +32,22 @@
                     </p>
                     <p class="mt-4 break-words">
                         O objetivo do <strong>BackRemove</strong> é fornecer uma solução simples e eficiente para remover fundos de imagens, utilizando técnicas 
-                        avançadas de processamento de imagem. O projeto é construído com PHP e CodeIgniter, e utiliza a biblioteca OpenCV para realizar 
+                        avançadas de processamento de imagem. O projeto é construído com PHP e CodeIgniter, e utiliza a biblioteca RemBG para realizar 
                         a remoção de fundo.
                     </p>
                     
                     <div class="text-center items-center justify-between font-bold mt-6 flex flex-col md:flex-row gap-4">
                         <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>PHP</span></p>
                         <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>CodeIgniter</span></p>
-                        <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>OpenCV</span></p>
+                        <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>RemBG</span></p>
                         <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>Javascript</span></p>
                         <p class="border rounded-lg border-white px-5 py-2 hover:scale-105 duration-200 ease-in-outtransition hover:text-gray-800 hover:bg-blue-100"><span>Tailwind</span></p>
                     </div>
                 </div>
             </div>
             
-            <div class="flex-col lg:flex-row gap-6 flex items-center justify-center">
-                <div class="bg-[url('<?= base_url('img/iDeno.jpg') ?>')] hidden lg:block lg:w-[25rem] w-[15rem] mt-6 mx-auto border-4 border-gray-700 rounded-3xl shadow-lg">
+            <!-- <div class="flex-col lg:flex-row gap-6 flex items-center justify-center">
+                <div class="bg-[url('<?= base_url('img/iDeno.jpg') ?>')] lg:hidden block lg:w-[25rem] w-[15rem] mt-6 mx-auto border-4 border-gray-700 rounded-3xl shadow-lg">
                     <img src="<?= $camera ?>" alt="Zay Anime" class="w-full h-full object-cover rounded-3xl">
                 </div>
 
@@ -79,7 +79,7 @@
                         entrar em contato através da página de contato ou visitar o repositório no GitHub.
                     </p>
                 </div> 
-            </div>
+            </div> -->
         </div>
     </div>
 <?=  $this->endSection() ?>

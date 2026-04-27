@@ -15,11 +15,17 @@
                     <div class="bg-blue-100 p-6 rounded-full">
                         <i class="fa-solid fa-cloud-arrow-up text-4xl text-blue-600"></i>
                     </div>
-                    <span class="font-bold text-2xl">Selecionar Imagem</span>
-                    <p class="text-gray-500 max-w-xs text-sm">
-                        Formatos: <span class="font-mono">png, jpg, webp, bmp, heic</span>
-                    </p>
-                    <span class="text-sm text-blue-400 italic">ou arraste para aqui</span>
+                    <div id="upload">
+                        <span class="font-bold text-2xl">Selecionar Imagem</span>
+                        <p class="text-gray-500 max-w-xs text-sm">
+                            Formatos: <span class="font-mono">png, jpg, webp, bmp, heic</span>
+                        </p>
+                        <span class="text-sm text-blue-400 italic">ou arraste para aqui</span>
+                    </div>
+
+                    <button id="btn-processar"></button>
+                    
+                    <img id="result-img" class="hidden" alt="Imagem processada">
                 </div>
                 <input type="file" name="fileUpload" id="fileUpload" accept="image/*" class="hidden" onChange="handleFileSelect(this)">
             </label>
